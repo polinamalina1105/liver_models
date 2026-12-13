@@ -1,0 +1,2 @@
+﻿run_name,date,n_models,members,threshold_mode,threshold,n_test_patients,n_tumor_patients,liver_dice,tumor_precision,tumor_recall,tumor_dice
+3_densenet201,2026-10-30T22:46:51,3,densenet201/fold_1; densenet201/fold_2; densenet201/fold_3,calibrated,0.21666666666666667,20,18,0.9628368844765107,0.6436135976977397,0.7555309183346102,0.6505468084685577

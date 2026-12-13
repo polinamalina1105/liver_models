@@ -1,0 +1,17 @@
+.git
+.env
+data/
+.cache/
+experiments/
+weights/
+ensemble/
+results/
+**/figures/*.png
+**/figures/*.pdf
+dataset_index/slices_checkpoint.csv
+dataset_index/slices_index.xlsx
+dataset_index/dataset_patient_stats.csv
+dataset_index/dataset_stats.txt
+**/__pycache__/
+**/*.py[cod]
+**/*.log

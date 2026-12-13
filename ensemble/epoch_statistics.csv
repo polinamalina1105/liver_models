@@ -1,0 +1,5 @@
+﻿encoder;fold_1;fold_2;fold_3;mean_epochs;sd_epochs;sem_epochs
+resnet50;31;40;23;31.3333;8.5049;4.9103
+densenet201;33;40;21;31.3333;9.6090;5.5478
+efficientnet_b4;39;32;17;29.3333;11.2398;6.4893
+convnextv2_nano;23;22;27;24.0000;2.6458;1.5275

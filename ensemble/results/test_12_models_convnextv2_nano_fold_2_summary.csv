@@ -1,0 +1,2 @@
+﻿run_name,date,n_models,members,threshold_mode,threshold,n_test_patients,n_tumor_patients,liver_dice,tumor_precision,tumor_recall,tumor_dice
+test_12_models_convnextv2_nano_fold_2,2026-10-31T01:22:43,1,convnextv2_nano/fold_2,calibrated,0.4,20,18,0.9609237588553234,0.754427403569021,0.6113136326886147,0.6496065775128225

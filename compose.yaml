@@ -1,0 +1,31 @@
+name: liver-segmentation
+
+services:
+  liver-experiment:
+    gpus: all
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: liver-segmentation-experiment:local
+    working_dir: /workspace
+    command: ["python", "evaluate_report.py"]
+    init: true
+    shm_size: 8gb
+    environment:
+      PYTHONUNBUFFERED: "1"
+      HF_HOME: /cache/huggingface
+      TORCH_HOME: /cache/torch
+      LIVER_DATA_DIR: /data/Task03_Liver
+      LIVER_INDEX_DIR: /workspace/dataset_index
+      LIVER_EXPERIMENT_ID: ${LIVER_EXPERIMENT_ID:-section5_report_check}
+      LIVER_MODEL_DIR: ${LIVER_MODEL_DIR:-/workspace/weights}
+      LIVER_RESULTS_DIR: /workspace/results/${LIVER_EXPERIMENT_ID:-section5_report_check}
+      LIVER_FIGURES_DIR: /workspace/results/${LIVER_EXPERIMENT_ID:-section5_report_check}/figures
+      LIVER_STATS_DIR: /workspace/results/${LIVER_EXPERIMENT_ID:-section5_report_check}/dataset_stats
+      LIVER_DEVICE: ${LIVER_DEVICE:-auto}
+      LIVER_TEST_BATCH_SIZE: ${LIVER_TEST_BATCH_SIZE:-1}
+      LIVER_OVERWRITE_RESULTS: ${LIVER_OVERWRITE_RESULTS:-0}
+    volumes:
+      - .:/workspace
+      - ./data:/data:ro
+      - ./.cache:/cache

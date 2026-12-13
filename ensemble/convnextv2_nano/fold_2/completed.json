@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "encoder": "convnextv2_nano",
+  "fold": 2,
+  "best_epoch": 12,
+  "best_tumor_macro_dice": 0.6104067613298007,
+  "epochs_run": 22,
+  "n_val_tumor_patients": 33,
+  "seconds": 18691.546000000002,
+  "fold_sha256": "8b32b4446b81600f6f7019ce9c9c14e92e19104369cc1b0748eea13e801a50d9"
+}

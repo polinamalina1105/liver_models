@@ -1,0 +1,69 @@
+{
+  "run_name": "3_efficientnet_b4",
+  "threshold_mode": "calibrated",
+  "fixed_threshold": null,
+  "ensemble_threshold": 0.18333333333333332,
+  "threshold_rule": "p2>=t -> tumor; else p1>p0 -> liver; else background",
+  "ensemble_rule": "arithmetic_mean_softmax_probabilities",
+  "metrics": "patient_macro; tumor metrics only on GT tumor-positive patients",
+  "test_ids": [
+    "liver_100",
+    "liver_104",
+    "liver_111",
+    "liver_124",
+    "liver_13",
+    "liver_17",
+    "liver_25",
+    "liver_28",
+    "liver_31",
+    "liver_32",
+    "liver_38",
+    "liver_46",
+    "liver_50",
+    "liver_59",
+    "liver_65",
+    "liver_74",
+    "liver_75",
+    "liver_8",
+    "liver_84",
+    "liver_9"
+  ],
+  "folds_sha256": "8b32b4446b81600f6f7019ce9c9c14e92e19104369cc1b0748eea13e801a50d9",
+  "members": [
+    {
+      "encoder": "efficientnet_b4",
+      "fold": 1,
+      "architecture": "unetpp",
+      "val_threshold": 0.1,
+      "checkpoint": "E:\\PyProject\\Liver03Unet\\ensemble\\efficientnet_b4\\fold_1\\best_model.pth"
+    },
+    {
+      "encoder": "efficientnet_b4",
+      "fold": 2,
+      "architecture": "unetpp",
+      "val_threshold": 0.35,
+      "checkpoint": "E:\\PyProject\\Liver03Unet\\ensemble\\efficientnet_b4\\fold_2\\best_model.pth"
+    },
+    {
+      "encoder": "efficientnet_b4",
+      "fold": 3,
+      "architecture": "unetpp",
+      "val_threshold": 0.1,
+      "checkpoint": "E:\\PyProject\\Liver03Unet\\ensemble\\efficientnet_b4\\fold_3\\best_model.pth"
+    }
+  ],
+  "results": {
+    "run_name": "3_efficientnet_b4",
+    "date": "2026-10-30T22:13:12",
+    "n_models": 3,
+    "members": "efficientnet_b4/fold_1; efficientnet_b4/fold_2; efficientnet_b4/fold_3",
+    "threshold_mode": "calibrated",
+    "threshold": 0.18333333333333332,
+    "n_test_patients": 20,
+    "n_tumor_patients": 18,
+    "liver_dice": 0.963116950448827,
+    "tumor_precision": 0.7006794374410095,
+    "tumor_recall": 0.7037970337361039,
+    "tumor_dice": 0.660946582274865
+  }
+}

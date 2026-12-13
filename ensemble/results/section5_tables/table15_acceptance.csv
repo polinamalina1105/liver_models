@@ -1,0 +1,4 @@
+﻿metric,requirement,result,point_estimate_met,ci_lower_bound_met
+Dice опухоли (18 пациентов),>= 0.70,"0,710 (0,602–0,795)",True,False
+Dice печени (20 пациентов),>= 0.96,"0,965 (0,953–0,973)",True,False
+Прирост Dice опухоли к среднему одиночных,>= 0.05,"0,077 (0,045–0,111)",True,False

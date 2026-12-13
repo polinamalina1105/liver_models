@@ -1,0 +1,55 @@
+{
+  "run_name": "test_12_models_densenet201_fold_1",
+  "threshold_mode": "calibrated",
+  "fixed_threshold": null,
+  "ensemble_threshold": 0.2,
+  "threshold_rule": "p2>=t -> tumor; else p1>p0 -> liver; else background",
+  "ensemble_rule": "arithmetic_mean_softmax_probabilities",
+  "metrics": "patient_macro; tumor metrics only on GT tumor-positive patients",
+  "test_ids": [
+    "liver_100",
+    "liver_104",
+    "liver_111",
+    "liver_124",
+    "liver_13",
+    "liver_17",
+    "liver_25",
+    "liver_28",
+    "liver_31",
+    "liver_32",
+    "liver_38",
+    "liver_46",
+    "liver_50",
+    "liver_59",
+    "liver_65",
+    "liver_74",
+    "liver_75",
+    "liver_8",
+    "liver_84",
+    "liver_9"
+  ],
+  "folds_sha256": "8b32b4446b81600f6f7019ce9c9c14e92e19104369cc1b0748eea13e801a50d9",
+  "members": [
+    {
+      "encoder": "densenet201",
+      "fold": 1,
+      "architecture": "unetpp",
+      "val_threshold": 0.2,
+      "checkpoint": "E:\\PyProject\\Liver03Unet\\ensemble\\densenet201\\fold_1\\best_model.pth"
+    }
+  ],
+  "results": {
+    "run_name": "test_12_models_densenet201_fold_1",
+    "date": "2026-10-31T00:38:41",
+    "n_models": 1,
+    "members": "densenet201/fold_1",
+    "threshold_mode": "calibrated",
+    "threshold": 0.2,
+    "n_test_patients": 20,
+    "n_tumor_patients": 18,
+    "liver_dice": 0.9592593653701508,
+    "tumor_precision": 0.8158863916003088,
+    "tumor_recall": 0.6344574110127364,
+    "tumor_dice": 0.6673296557930651
+  }
+}

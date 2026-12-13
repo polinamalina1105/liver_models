@@ -1,0 +1,13 @@
+{
+  "type": "warm_start_from_best_after_power_failure",
+  "source_folder": "E:\\PyProject\\Liver03Unet\\experiments\\experiment_002\\unetpp\\efficientnet_b4\\fold_2.failed_20261028_201611_035218",
+  "source_best_sha256": "3bcd39f1041a6be753289373c2f4469dc7eea4f20d1cfa04b08a89cc08b1dcc3",
+  "source_best_epoch": 29,
+  "last_completed_epoch_before_failure": 29,
+  "first_recovery_epoch": 30,
+  "optimizer_state_restored": false,
+  "scheduler_state_reconstructed_from_history": true,
+  "rng_state_restored": false,
+  "reset_early_stop_counter": false,
+  "date": "2026-10-28T20:40:32"
+}

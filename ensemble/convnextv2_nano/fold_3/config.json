@@ -1,0 +1,59 @@
+{
+  "code_sha256": "bb327af12e2a691d619de12af2c7a5b93d4c16a64f35678601d450a74f0a84e4",
+  "index_sha256": "0e7ee6f880692cea1c33baa63c9d4e94d286c106ec597bd11f43ebd864ee9229",
+  "architecture": "unetpp",
+  "data_dir": "E:\\Users\\VSKozlov\\Downloads\\Task03_Liver-008\\Task03_Liver",
+  "index_dir": "E:\\PyProject\\Liver03Unet\\dataset_index",
+  "folds_file": "E:\\PyProject\\Liver03Unet\\dataset_index\\folds3.json",
+  "pretrained": true,
+  "image_size": 512,
+  "hu_window": [
+    -100.0,
+    200.0
+  ],
+  "context_slices": 3,
+  "max_epochs": 150,
+  "batch_size": 4,
+  "accumulation_steps": 2,
+  "val_batch_size": 4,
+  "samples_per_epoch": 8192,
+  "sampling_proportions": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "lr_encoder": 0.0001,
+  "lr_decoder": 0.0003,
+  "weight_decay": 0.0001,
+  "ce_class_weights": [
+    0.5,
+    1.0,
+    3.0
+  ],
+  "loss_weights": [
+    0.5,
+    0.25,
+    0.25
+  ],
+  "early_stop_patience": 10,
+  "scheduler_patience": 4,
+  "min_dice_improvement": 0.001,
+  "seed": 42,
+  "log_every_batches": 100,
+  "encoder_timm_names": {
+    "resnet50": "resnet50.a1_in1k",
+    "densenet201": "densenet201.tv_in1k",
+    "efficientnet_b4": "efficientnet_b4.ra2_in1k",
+    "convnextv2_nano": "convnextv2_nano.fcmae_ft_in22k_in1k",
+    "lowformer_b0": "lowformer_b0.in1k",
+    "lowformer_b1": "lowformer_b1.in1k"
+  },
+  "fold_sha256": "8b32b4446b81600f6f7019ce9c9c14e92e19104369cc1b0748eea13e801a50d9",
+  "encoder": "convnextv2_nano",
+  "encoder_timm_name": "convnextv2_nano.fcmae_ft_in22k_in1k",
+  "fold": 3,
+  "split_hash": "d2f8cfb8cc4d195bdb3506f802012a177efbc0516be8ea65a71c99d389719b20",
+  "seed_actual": 45,
+  "run_dir": "E:\\PyProject\\Liver03Unet\\experiments\\experiment_004\\unetpp\\convnextv2_nano\\fold_3",
+  "created_at": "2026-10-29T18:40:16"
+}

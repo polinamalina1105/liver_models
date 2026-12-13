@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "encoder": "densenet201",
+  "fold": 2,
+  "best_epoch": 25,
+  "best_tumor_macro_dice": 0.6233806859438862,
+  "epochs_run": 40,
+  "n_val_tumor_patients": 33,
+  "seconds": 46392.437999999995,
+  "fold_sha256": "8b32b4446b81600f6f7019ce9c9c14e92e19104369cc1b0748eea13e801a50d9"
+}
